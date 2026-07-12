@@ -13,7 +13,7 @@ async function auth(req,res,next){
             if (userExist.email===decoded.email &&
                 userExist.password===decoded.password
             ){
-                console.log("Token verified")
+                // console.log("Token verified")
                 next()
             }else{
                 return res.status(400).json({success:false})
