@@ -5,6 +5,7 @@ import Header from './subcomponents/Header'
 import { useEffect } from 'react'
 import axios from 'axios'
 import Xpmeter from './XpMeter'
+import pokedata from "../assets/pokemon2_151.json"
 
 
 
@@ -48,6 +49,8 @@ function Userprofile() {
 
     const [showRight, setShowRight] = useState(false)
     const [showLeft, setShowLeft] = useState(false)
+    const [activeTab, setActiveTab] = useState('posts')
+
 
     const handleLeftToggle = () => {
         setShowLeft(!showLeft);
@@ -55,6 +58,9 @@ function Userprofile() {
     const handleRightToggle = () => {
         setShowRight(!showRight);
     }
+
+    const [hoveredPokemon, setHoveredPokemon] = useState(null);
+    const [currLevel,setCurrLevel] = useState(0)
 
     return (
         <>
@@ -114,29 +120,60 @@ function Userprofile() {
                                 <p className="pixel-text text-sm text-[#4b6f35]">User data not available</p>
                             )}
                         </section>
-                        <div>
-                            {posts.length > 0 ? (
-                                <div className="space-y-2">
-                                    {posts.map((post) => (
-                                        <Link
-                                            key={post._id}
-                                            to={`/post/${post._id}`}
-                                            className='interactive-card block border-4 border-[#233b1d] bg-[#f8f7de] p-3 text-inherit'
-                                        >
-                                            <div key={post._id} className="space-y-1">
-                                                <p className="font-medium text-[#183618]">{post.title}</p>
-                                                <div className="flex flex-wrap gap-3 text-sm text-[#4b6f35]">
+                        <section className="game-panel p-4">
+                            <div className='grid grid-cols-2 border-4 border-[#233b1d] bg-secondary p-2'>
+                                <button
+                                    type="button"
+                                    onClick={() => setActiveTab('posts')}
+                                    className={`px-4 py-2 text-center text-sm font-medium transition ${activeTab === 'posts' ? 'bg-[#5fb34b] text-[#fff8db]' : 'text-[#183618] hover:bg-[#fff8db]'}`}
+                                >
+                                    Posts
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setActiveTab('pokemon')}
+                                    className={`px-4 py-2 text-center text-sm font-medium transition ${activeTab === 'pokemon' ? 'bg-[#5fb34b] text-[#fff8db]' : 'text-[#183618] hover:bg-[#fff8db]'}`}
+                                >
+                                    Pokemon
+                                </button>
+                            </div>
+                            {activeTab === 'posts' ? (
+                                posts.length > 0 ? (
+                                    <div className="space-y-2 pt-4">
+                                        {posts.map((post) => (
+                                            <Link
+                                                key={post._id}
+                                                to={`/post/${post._id}`}
+                                                className='interactive-card block border-4 border-[#233b1d] bg-[#fcfbe9] p-3 text-inherit'
+                                            >
+                                                <p className="text-base font-medium text-[#183618]">{post.title}</p>
+                                                <div className="mt-1 flex flex-wrap gap-3 text-sm text-[#4b6f35]">
                                                     <p>Views: {post.views}</p>
                                                     <p>Time: {formatDate(post.time)}</p>
                                                 </div>
-                                            </div>
-                                        </Link>
+                                            </Link>
+                                        ))}
+                                    </div>
+                                ) : (
+                                    <p className="pt-4 text-sm text-[#4b6f35]">No posts available</p>
+                                )
+                            ) : (
+                                <div className="grid gap-2 pt-4 sm:grid-cols-4">
+                                    {pokedata.slice(0, userData.level).map((pokemon) => (
+                                        <div
+                                            key={pokemon.id}
+                                            onMouseEnter={() => setHoveredPokemon(pokemon.id)}
+                                            onMouseLeave={() => setHoveredPokemon(null)}
+                                            className="flex flex-col items-center justify-center gap-1 border-4 border-[#233b1d] bg-[#fcfbe9] px-4 py-3 text-sm font-medium text-[#183618] transition hover:bg-[#fff8db]"
+                                        >
+                                            <img src={hoveredPokemon === pokemon.id ? pokemon.gif : pokemon.image} alt={pokemon.name} className="mb-2 h-25 w-20 transition duration-1000" />
+                                            <div>{pokemon.types.join(', ')}</div>
+                                            <div>{pokemon.name}</div>
+                                        </div>
                                     ))}
                                 </div>
-                            ) : (
-                                <p className="pixel-text text-sm text-[#4b6f35]">No posts available</p>
                             )}
-                        </div>
+                        </section>
                     </div>
                 </div>
                 <div className="hidden lg:block">

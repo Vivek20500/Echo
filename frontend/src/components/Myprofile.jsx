@@ -12,7 +12,6 @@ function Myprofile() {
 
 
     const [userData, setUserData] = useState(null)
-    console.log("userData:", userData)
     const [posts, setPosts] = useState([])
     const [activeTab, setActiveTab] = useState('posts')
 
