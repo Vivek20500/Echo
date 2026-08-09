@@ -2,6 +2,9 @@ import { useState,useEffect } from 'react'
 import { Link,useNavigate } from 'react-router-dom'
 import Header from './subcomponents/Header'
 import axios from 'axios'
+import pokedata from "../assets/pokemon2_151.json"
+import Back from './subcomponents/Back'
+import Xpmeter from './XpMeter'
 
 function Myprofile() {
     const navigate = useNavigate();
@@ -9,7 +12,10 @@ function Myprofile() {
 
 
     const [userData, setUserData] = useState(null)
+    console.log("userData:", userData)
     const [posts, setPosts] = useState([])
+    const [activeTab, setActiveTab] = useState('posts')
+
 
     const formatDate = (value) => {
         if (!value) {
@@ -47,49 +53,100 @@ function Myprofile() {
         localStorage.removeItem("token");
         navigate("/login");
     }
+    const [hoveredPokemon, setHoveredPokemon] = useState(null);
+    const [currLevel,setCurrLevel] = useState(0)
+    
 
     return (
         <>
             <Header />
-            <main className="page-enter mx-auto w-full max-w-4xl space-y-4 p-3 sm:p-6">
+            <main className="page-enter relative z-10 mx-auto w-full max-w-4xl space-y-4 p-3 sm:p-6">
                 <div>
-                    <section className="rounded-lg p-5 glass-panel">
+                    <section className="game-panel p-5">
                         {userData ? (
-                            <div className="space-y-2">
-                                <p className="text-2xl font-semibold text-white">{userData.name}</p>
-                                <p className="text-sm text-slate-300">{userData.email}</p>
-                                <p className="text-sm text-slate-400">Joined: {formatDate(userData.createdDate)}</p>
+                            <div className="space-y-2 grid grid-cols-1 gap-4 md:grid md:grid-cols-2">
+                                <div>
+                                    <div>
+                                        <p className="pixel-title text-xl text-[#183618]">{userData.name}</p>
+                                        <p className="pixel-text mt-2 text-sm text-[#4b6f35]">{userData.email}</p>
+                                        <p className="pixel-label mt-2 text-sm text-[#4b6f35]">Joined: {formatDate(userData.createdDate)}</p>
+                                    </div>
+                                    <div>
+                                        {userData.experience && (
+                                            <p className="pixel-label text-sm text-[#4b6f35]">Level: {Math.floor(Math.pow(userData.experience, 1/1.83575))+1}</p>
+                                        )}
+                                    </div>
+                                </div>
+                                <div>
+                                    {userData.experience && userData.level && (
+                                        <Xpmeter user={userData} />
+                                    )}
+                                </div>
                             </div>
                         ) : (
-                            <p className="text-sm text-slate-400">User data not available</p>
+                            <p className="pixel-text text-sm text-[#4b6f35]">User data not available</p>
                         )}
                     </section>
-                    <div className="mt-3">
-                        <button onClick={handleLogout} className="rounded-md border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-900">
+                    <div className="mt-3 flex items-center justify-between gap-2">
+                        <Back/>
+                        <button onClick={handleLogout} className="poke-button px-4 py-2 text-[10px]">
                             Log out
                         </button>
                     </div>
                 </div>
-                <section className="rounded-lg p-4 glass-panel">
-                    <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Your Posts</h2>
-                    {posts.length > 0 ? (
-                        <div className="space-y-2">
-                            {posts.map((post) => (
-                                <Link
-                                    key={post._id}
-                                    to={`/post/${post._id}`}
-                                    className='interactive-card block rounded-lg border border-slate-800 p-3 text-inherit'
+
+                <section className="game-panel p-4">
+                    <div className='grid grid-cols-2 border-4 border-[#233b1d] bg-secondary p-2'>
+                        <button
+                            type="button"
+                            onClick={() => setActiveTab('posts')}
+                            className={`px-4 py-2 text-center text-sm font-medium transition ${activeTab === 'posts' ? 'bg-[#5fb34b] text-[#fff8db]' : 'text-[#183618] hover:bg-[#fff8db]'}`}
+                        >
+                            Posts
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => setActiveTab('pokemon')}
+                            className={`px-4 py-2 text-center text-sm font-medium transition ${activeTab === 'pokemon' ? 'bg-[#5fb34b] text-[#fff8db]' : 'text-[#183618] hover:bg-[#fff8db]'}`}
+                        >
+                            Pokemon
+                        </button>
+                    </div>
+                    {activeTab === 'posts' ? (
+                        posts.length > 0 ? (
+                            <div className="space-y-2 pt-4">
+                                {posts.map((post) => (
+                                    <Link
+                                        key={post._id}
+                                        to={`/post/${post._id}`}
+                                        className='interactive-card block border-4 border-[#233b1d] bg-[#fcfbe9] p-3 text-inherit'
+                                    >
+                                        <p className="text-base font-medium text-[#183618]">{post.title}</p>
+                                        <div className="mt-1 flex flex-wrap gap-3 text-sm text-[#4b6f35]">
+                                            <p>Views: {post.views}</p>
+                                            <p>Time: {formatDate(post.time)}</p>
+                                        </div>
+                                    </Link>
+                                ))}
+                            </div>
+                        ) : (
+                            <p className="pt-4 text-sm text-[#4b6f35]">No posts available</p>
+                        )
+                    ) : (
+                        <div className="grid gap-2 pt-4 sm:grid-cols-4">
+                            {pokedata.slice(0, userData.level).map((pokemon) => (
+                                <div
+                                    key={pokemon.id}
+                                    onMouseEnter={() => setHoveredPokemon(pokemon.id)}
+                                    onMouseLeave={() => setHoveredPokemon(null)}
+                                    className="flex flex-col items-center justify-center gap-1 border-4 border-[#233b1d] bg-[#fcfbe9] px-4 py-3 text-sm font-medium text-[#183618] transition hover:bg-[#fff8db]"
                                 >
-                                    <p className="text-base font-medium text-white">{post.title}</p>
-                                    <div className="mt-1 flex flex-wrap gap-3 text-sm text-slate-400">
-                                        <p>Views: {post.views}</p>
-                                        <p>Time: {formatDate(post.time)}</p>
-                                    </div>
-                                </Link>
+                                    <img src={hoveredPokemon === pokemon.id ? pokemon.gif : pokemon.image} alt={pokemon.name} className="mb-2 h-25 w-20 transition duration-1000" />
+                                    <div>{pokemon.types.join(', ')}</div>
+                                    <div>{pokemon.name}</div>
+                                </div>
                             ))}
                         </div>
-                    ) : (
-                        <p className="text-sm text-slate-400">No posts available</p>
                     )}
                 </section>
             </main>

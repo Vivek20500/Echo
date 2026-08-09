@@ -5,12 +5,12 @@ import { Link } from 'react-router-dom'
 
 function Header() {
   return (
-    <header className='sticky top-0 z-30 w-full border-b border-slate-800 bg-slate-950/95 px-4 py-3'>
+    <header className='sticky top-0 z-30 w-full border-b-4 border-[#233b1d] bg-[#f8f7de]/95 px-4 py-3 backdrop-blur-sm'>
       <div className='mx-auto flex w-full max-w-6xl flex-col gap-3 sm:flex-row sm:items-center'>
 
         <Link
           to='/home'
-          className='w-fit text-2xl font-semibold tracking-normal text-slate-50 transition hover:shadow-md hover:drop-shadow-lime-50 hover:drop-shadow-md sm:text-3xl'
+          className='pixel-title w-fit text-lg text-[#183618] transition hover:-translate-y-px sm:text-2xl'
         >
           Echo
         </Link>
@@ -21,7 +21,7 @@ function Header() {
 
         <Link
           to={`/me`}
-          className='w-fit rounded-md px-3 py-2 text-sm font-medium text-slate-300 transition hover:bg-slate-900 hover:text-white border-2 border-white/35 hover:border-white/50 hover:shadow-md hover:shadow-white/20'
+          className='poke-button w-fit px-3 py-2 text-[10px] font-medium text-[#fff8db]'
         >
           Your Profile
         </Link>

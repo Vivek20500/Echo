@@ -21,8 +21,9 @@ function Login() {
 
   const handleLogin=async()=>{
     try{
+      const lowerEmail=email.toLowerCase()
       const response=await axios.post(`${apiURL}/login`,{
-        email,password
+        email:lowerEmail,password
       })
       localStorage.setItem("token",response.data.token)
       navigate('/home')
@@ -34,64 +35,64 @@ function Login() {
 
   return (
     <>
-      <div className='page-enter min-h-screen w-full flex items-center justify-center px-4 py-8 text-slate-100'>
-        <div className='auth-panel w-full max-w-sm overflow-hidden rounded-lg glass-panel'>
-          <div className='border-b border-slate-800 px-5 py-5'>
-            <h1 className='text-2xl font-semibold text-white'>Log in</h1>
-            <p className='mt-1 text-sm text-slate-400'>Welcome back to Echo.</p>
+      <div className='page-enter relative flex min-h-screen w-full items-center justify-center px-4 py-8 text-slate-100'>
+        <div className='auth-panel z-10 w-full max-w-sm overflow-hidden game-panel'>
+          <div className='border-b-4 border-[#233b1d] bg-[#5fb34b] px-5 py-5'>
+            <h1 className='pixel-title text-xl text-[#fff8db]'>Log in</h1>
+            <p className='pixel-text mt-2 text-sm text-[#183618]'>Welcome back to Echo.</p>
           </div>
 
-          <div className='flex border-b border-slate-800 text-sm'>
+          <div className='flex border-b-4 border-[#233b1d] bg-secondary text-sm'>
+            <p className='w-1/2 cursor-pointer border-r-4 border-[#233b1d] bg-[#f8f7de] px-5 py-3 text-center font-medium text-[#183618]'>Login Page</p>
             <p
-              className='w-1/2 cursor-pointer border-b-2 border-slate-200 px-5 py-3 text-center font-medium text-white'
-            >Login Page</p>
-            <p 
               onClick={()=>handleRegister()}
-              className='w-1/2 cursor-pointer px-5 py-3 text-center text-slate-400 transition hover:bg-slate-900 hover:text-white'
+              className='w-1/2 cursor-pointer px-5 py-3 text-center text-[#183618] transition hover:bg-[#fff8db]'
             >Register</p>
           </div>
-          
-          <div className='space-y-4 px-5 py-5'>
+
+          <div className='space-y-4 bg-[#fcfbe9] px-5 py-5'>
             <div>
-              <p className='mb-2 text-sm font-medium text-slate-200'>Email</p>
-              <input 
+              <p className='pixel-label mb-2 text-sm font-medium text-[#183618]'>Email</p>
+              <input
                 required={true}
-                type='email' 
+                type='email'
                 placeholder='Email'
                 value={email}
-                className='w-full rounded-md border border-slate-700 bg-slate-950 px-3 py-2.5 text-slate-100 outline-none transition placeholder:text-slate-500 focus:border-slate-400'
+                className='w-full border-4 border-[#233b1d] bg-[#fffef5] px-3 py-2.5 text-[#183618] outline-none placeholder:text-[#78905c] focus:border-[#4f8ec7]'
                 onChange={e=>setEmail(e.target.value)}/>
             </div>
 
             <div>
-              <p className='mb-2 text-sm font-medium text-slate-200'>Password</p>
-              <div className='flex overflow-hidden rounded-md border border-slate-700 bg-slate-950 transition focus-within:border-slate-400'>
+              <p className='pixel-label mb-2 text-sm font-medium text-[#183618]'>Password</p>
+              <div className='flex overflow-hidden border-4 border-[#233b1d] bg-[#fffef5]'>
                 <input
                   required={true}
-                  type={show?'text':'password'} 
+                  type={show?'text':'password'}
                   placeholder='Password'
                   value={password}
-                  className='min-w-0 flex-1 bg-transparent px-3 py-2.5 text-slate-100 outline-none placeholder:text-slate-500'
+                  className='min-w-0 flex-1 bg-transparent px-3 py-2.5 text-[#183618] outline-none placeholder:text-[#78905c]'
                   onChange={e=>setPassword(e.target.value)}
                 />
                 <button
-                  className='cursor-pointer border-l border-slate-700 px-3 text-sm text-slate-300 transition hover:bg-slate-900 hover:text-white' 
-                  onClick={()=>setShow(!show)}
+                  className='cursor-pointer border-l-4 border-[#233b1d] bg-[#7fc8ff] px-3 text-sm text-[#183618] transition hover:bg-[#4f8ec7]'
+                  
+                  onClick={() => {
+                    setShow(!show)
+                  }}
                 >{show?'Hide':'Show'}</button>
               </div>
             </div>
 
-            <div className='min-h-6 rounded-md text-sm font-medium text-red-300'>
+            <div className='min-h-6 rounded-md text-sm font-medium text-[#b22d3a]'>
               {message}
             </div>
 
             <button
               onClick={()=>handleLogin()}
-              className='primary-button w-full cursor-pointer px-4 py-3'
+              className='poke-button w-full cursor-pointer px-4 py-3'
             >Submit</button>
           </div>
         </div>
-        
       </div>
     </>
   )

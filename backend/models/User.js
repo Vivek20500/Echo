@@ -4,20 +4,49 @@ const userSchema=new mongoose.Schema(
     {
         name:{
             type:String,
-            require:true
+            required:true
         },
         email:{
             type:String,
-            require:true,
+            required:true,
             unique:true
         },
         password:{
             type:String,
-            require:true
+            required:true
+        },
+        postCounts:{
+            type:Number,
+            required:true,
+            default:0
+        },
+        likeCounts:{
+            type:Number,
+            required:true,
+            default:0
+        },
+        pokemon:{
+            type:[String],
+            default:[]
+        },
+        pokeballs:{
+            type:Number,
+            required:true,
+            default:0
+        },
+        experience:{
+            type:Number,
+            required:true,
+            default:0
+        },
+        level:{
+            type:Number,
+            required:true,
+            default:1
         },
         createdDate:{
             type:Date,
-            require:true
+            required:true
         }
     }
 )

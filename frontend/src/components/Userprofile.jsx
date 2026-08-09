@@ -1,14 +1,14 @@
 import { React, useState } from 'react'
 import { useNavigate, useParams, Link } from 'react-router-dom'
-import { Right,Left } from './subcomponents/SideBox'
+import { Right, Left } from './subcomponents/SideBox'
 import Header from './subcomponents/Header'
 import { useEffect } from 'react'
 import axios from 'axios'
+import Xpmeter from './XpMeter'
 
 
 
-
-function ProfileMe() {
+function Userprofile() {
     const navigate = useNavigate()
     const id = useParams().id
     const apiURL = import.meta.env.VITE_API_URL
@@ -46,37 +46,74 @@ function ProfileMe() {
 
     }, [id]);
 
+    const [showRight, setShowRight] = useState(false)
+    const [showLeft, setShowLeft] = useState(false)
+
+    const handleLeftToggle = () => {
+        setShowLeft(!showLeft);
+    }
+    const handleRightToggle = () => {
+        setShowRight(!showRight);
+    }
+
     return (
         <>
             <Header />
-            <div className="page-enter min-h-screen grid grid-cols-1 md:grid-cols-[250px_1fr_300px] gap-4 p-4">
-                <div className="md:block">
-                    <Left/>
+            <div className="fixed h-fit w-fit z-50 top-9/12 right-4 rounded-lg p-2 flex flex-col lg:hidden ">
+                <button className="h-20 w-40 rounded-t-full bg-red-600 px-3 py-1.5  z-50 border-4 border-[#233b1d] pixel-title text-sm text-[#fff8db] cursor-pointer"
+                    onClick={() => setShowLeft(!showLeft)}
+                >
+                    {showLeft ? <p>X</p> : <p>STATS</p>}
+                </button>
+                {/* <div className="h-1 w-full bg-[#233b1d]"></div> */}
+                <div className="absolute top-17 left-17 z-99 h-10 w-10 bg-white border-8 rounded-full border-[#233b1d]"></div>
 
+                <button className="h-20 w-40 rounded-b-full bg-white px-3 py-1.5 text-[10px] z-50 border-4 border-[#233b1d] pixel-title text-sm text-[#183618] cursor-pointer"
+                    onClick={() => setShowRight(!showRight)}
+                >
+                    {showRight ? <p>X</p> : <p>POST</p>}
+                </button>
+            </div>
+            <div className="page-enter relative z-10 min-h-screen grid grid-cols-1 gap-4 p-4 lg:grid-cols-[250px_1fr_300px]">
+                <div className="hidden lg:block">
+                    <Left />
                 </div>
-                <div className='overflow-hidden rounded-lg glass-panel'>
-
-                    <div className='flex items-center justify-between border-b border-slate-800 px-5 py-3'>
-                        <p className="text-sm font-medium text-slate-300">Profile</p>
+                <div className='overflow-hidden game-panel'>
+                    <div className='flex items-center justify-between border-b-4 border-[#233b1d] bg-[#5fb34b] px-5 py-3'>
+                        <p className="pixel-title text-sm text-[#fff8db]">Profile</p>
                         <button
-                            className='rounded-md border border-slate-700 px-3 py-1.5 text-sm text-slate-200 transition hover:bg-slate-900'
+                            className='poke-button px-3 py-1.5 text-[10px]'
                             onClick={() => navigate(`/home`)}
                         >
                             Back to feed
                         </button>
                     </div>
-                    <div className="space-y-4 p-5">
-                        <div className="rounded-lg border border-slate-800 bg-slate-950/40 p-5">
+                    <div className="space-y-4 bg-[#fcfbe9] p-5">
+                        <section className="game-panel p-5">
                             {userData ? (
-                                <div className="space-y-2">
-                                    <p className="text-2xl font-semibold text-white">{userData.name}</p>
-                                    <p className="text-sm text-slate-300">{userData.email}</p>
-                                    <p className="text-sm text-slate-400">Joined: {formatDate(userData.createdDate)}</p>
+                                <div className="space-y-2 grid grid-cols-1 gap-4 md:grid md:grid-cols-2">
+                                    <div>
+                                        <div>
+                                            <p className="pixel-title text-xl text-[#183618]">{userData.name}</p>
+                                            <p className="pixel-text mt-2 text-sm text-[#4b6f35]">{userData.email}</p>
+                                            <p className="pixel-label mt-2 text-sm text-[#4b6f35]">Joined: {formatDate(userData.createdDate)}</p>
+                                        </div>
+                                        <div>
+                                            {userData.experience && (
+                                                <p className="pixel-label text-sm text-[#4b6f35]">Level: {Math.floor(Math.pow(userData.experience, 1 / 1.83575)) + 1}</p>
+                                            )}
+                                        </div>
+                                    </div>
+                                    <div>
+                                        {userData.experience && userData.level && (
+                                            <Xpmeter user={userData} />
+                                        )}
+                                    </div>
                                 </div>
                             ) : (
-                                <p className="text-sm text-slate-400">User data not available</p>
+                                <p className="pixel-text text-sm text-[#4b6f35]">User data not available</p>
                             )}
-                        </div>
+                        </section>
                         <div>
                             {posts.length > 0 ? (
                                 <div className="space-y-2">
@@ -84,11 +121,11 @@ function ProfileMe() {
                                         <Link
                                             key={post._id}
                                             to={`/post/${post._id}`}
-                                            className='interactive-card block rounded-lg border border-slate-800 p-3 text-inherit'
+                                            className='interactive-card block border-4 border-[#233b1d] bg-[#f8f7de] p-3 text-inherit'
                                         >
                                             <div key={post._id} className="space-y-1">
-                                                <p className="font-medium text-white">{post.title}</p>
-                                                <div className="flex flex-wrap gap-3 text-sm text-slate-400">
+                                                <p className="font-medium text-[#183618]">{post.title}</p>
+                                                <div className="flex flex-wrap gap-3 text-sm text-[#4b6f35]">
                                                     <p>Views: {post.views}</p>
                                                     <p>Time: {formatDate(post.time)}</p>
                                                 </div>
@@ -97,18 +134,25 @@ function ProfileMe() {
                                     ))}
                                 </div>
                             ) : (
-                                <p className="text-sm text-slate-400">No posts available</p>
+                                <p className="pixel-text text-sm text-[#4b6f35]">No posts available</p>
                             )}
                         </div>
                     </div>
                 </div>
+                <div className="hidden lg:block">
+                    <Right />
+                </div>
 
-                <Right />
-
-
+                <div className={`${showLeft ? "fixed" : "hidden"} left-0 top-0 z-50 h-full w-full bg-[#000000]/50 lg:hidden`}>
+                    <Left />
+                </div>
+                <div className={`${showRight ? "fixed" : "hidden"} 
+                                z-50 h-lvh w-full flex justify-center items-center bg-[#000000]/50 lg:hidden`}>
+                    <Right />
+                </div>
             </div>
         </>
     )
 }
 
-export default ProfileMe
+export default Userprofile

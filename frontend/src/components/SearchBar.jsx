@@ -29,7 +29,7 @@ function SearchBar() {
     <>
       {searchOpen && (
         <div
-          className="fixed inset-0 z-40 bg-slate-950/45 backdrop-blur-sm"
+          className="fixed inset-0 z-40 bg-[#183618]/35 backdrop-blur-sm"
           onClick={() => setSearchOpen(false)}
         />
       )}
@@ -40,27 +40,27 @@ function SearchBar() {
             type="text"
             placeholder="Search user by name"
             value={searchQuery}
-            onFocus={() => setSearchOpen(true)}
+            onFocus={() => {
+              setSearchOpen(true)
+            }}
             onChange={(e)=>{
                 setSearchQuery(e.target.value)
             }}
-            className="w-full rounded-md border border-slate-800 bg-slate-900 px-3 py-2 text-sm text-slate-100 outline-none transition placeholder:text-slate-500 hover:border-slate-700 focus:border-slate-500"
+            className="w-full border-4 border-[#233b1d] bg-[#fffef5] px-3 py-2 text-sm text-[#183618] outline-none placeholder:text-[#78905c]"
           />
 
           {searchOpen && (
-            <div className="absolute left-0 right-0 mt-2 overflow-hidden rounded-md border border-slate-800 bg-slate-950 text-slate-100 shadow-xl shadow-slate-950/30">
-
+            <div className="absolute left-0 right-0 mt-2 overflow-hidden border-4 border-[#233b1d] bg-[#f8f7de] text-[#183618] shadow-xl">
               {searchResults.map((result, index) => (
                 <Link to={`/user/${result._id}`} key={index} onClick={()=>{
                     setSearchOpen(false)
                     setSearchQuery("")
                 }}>
-                  <div className="cursor-pointer border-b border-slate-900 px-3 py-2.5 transition last:border-b-0 hover:bg-slate-900">
-                    <p className="text-sm text-slate-100">{result.name}</p>  
+                  <div className="cursor-pointer border-b-2 border-[#233b1d] px-3 py-2.5 transition last:border-b-0 hover:bg-[#fff8db]">
+                    <p className="text-sm text-[#183618]">{result.name}</p>
                   </div>
                 </Link>
               ))}
-
             </div>
           )}
         </div>

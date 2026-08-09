@@ -3,6 +3,7 @@ import User from '../models/User.js'
 
 
 async function auth(req,res,next){
+    console.log("Auth middleware called")
     const token=req.headers.authorization?.split(" ")[1]
     try{
         const decoded=jwt.verify(token,'thisisareallyreallyhardcode')

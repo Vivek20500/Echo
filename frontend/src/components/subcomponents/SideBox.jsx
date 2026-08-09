@@ -18,48 +18,28 @@ export function Left() {
 
   return (
     <>
-      <div className="md:sticky top-20 w-full lg:w-auto rounded-lg p-4 glass-panel">
-
-        <div className="grid grid-cols-4 gap-3 lg:grid-cols-1 lg:gap-4">
-
-          <div>
-            <p className="text-xs uppercase tracking-wide text-slate-500">
-              Users
-            </p>
-            <p className="text-2xl font-semibold text-white">
-              {stats.totalUsers}
-            </p>
+      <div className="w-full rounded-lg p-2 game-panel lg:w-auto">
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-1 lg:gap-4">
+          <div className="border-4 border-[#233b1d] bg-[#f8f7de] p-3">
+            <p className="pixel-label text-xs uppercase tracking-wide text-[#4b6f35]">Users</p>
+            <p className="pixel-title mt-2 text-md text-[#183618]">{stats.totalUsers}</p>
           </div>
 
-          <div>
-            <p className="text-xs uppercase tracking-wide text-slate-500">
-              Posts
-            </p>
-            <p className="text-2xl font-semibold text-white">
-              {stats.totalPosts}
-            </p>
+          <div className="border-4 border-[#233b1d] bg-[#f8f7de] p-3">
+            <p className="pixel-label text-xs uppercase tracking-wide text-[#4b6f35]">Posts</p>
+            <p className="pixel-title mt-2 text-md text-[#183618]">{stats.totalPosts}</p>
           </div>
 
-          <div>
-            <p className="text-xs uppercase tracking-wide text-slate-500">
-              Likes
-            </p>
-            <p className="text-2xl font-semibold text-white">
-              {stats.totalLikes}
-            </p>
+          <div className="border-4 border-[#233b1d] bg-[#f8f7de] p-3">
+            <p className="pixel-label text-xs uppercase tracking-wide text-[#4b6f35]">Likes</p>
+            <p className="pixel-title mt-2 text-md text-[#183618]">{stats.totalLikes}</p>
           </div>
 
-          <div>
-            <p className="text-xs uppercase tracking-wide text-slate-500">
-              Views
-            </p>
-            <p className="text-2xl font-semibold text-white">
-              {stats.totalViews}
-            </p>
+          <div className="border-4 border-[#233b1d] bg-[#f8f7de] p-3">
+            <p className="pixel-label text-xs uppercase tracking-wide text-[#4b6f35]">Views</p>
+            <p className="pixel-title mt-2 text-md text-[#183618]">{stats.totalViews}</p>
           </div>
-
         </div>
-
       </div>
     </>
   )
@@ -116,53 +96,51 @@ export function Right() {
   const token = localStorage.getItem("token");
   const decoded = jwtDecode(token)
   return (
-    <div className="hidden lg:block">
-      <div className="sticky top-20">
-        <div className="w-[300px] rounded-lg p-4 glass-panel">
+    <>
+      <div className="">
+        <div className="sticky top-20">
+          <div className="w-75 game-panel p-4">
+            <h2 className="pixel-title mb-4 text-sm text-[#183618]">
+              Create Post
+            </h2>
 
-          <h2 className="text-lg font-semibold text-white mb-4">
-            Create Post
-          </h2>
+            <input
+              className="mb-3 w-full border-4 border-[#233b1d] bg-[#fffef5] px-3 py-2 text-sm text-[#183618] outline-none placeholder:text-[#78905c]"
+              placeholder="Title"
+              value={title}
+              onChange={(e) => {
+                setTitle(e.target.value)
+                if (e.target.value.length >= 50) {
+                  setMessage("title cant be longer than 50 letters")
+                } else {
+                  setMessage("")
+                }
+              }}
+            />
 
-          <input
-            className="w-full mb-3 rounded-md border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-slate-400"
-            placeholder="Title"
-            value={title}
-            onChange={(e) => {
-              setTitle(e.target.value)
-              if (e.target.value.length >= 50) {
-                setMessage("title cant be longer than 50 letters")
-              } else {
-                setMessage("")
-              }
-            }}
-          />
+            <textarea
+              rows={5}
+              className="w-full resize-none border-4 border-[#233b1d] bg-[#fffef5] px-3 py-2 text-sm text-[#183618] outline-none placeholder:text-[#78905c]"
+              placeholder="What's happening?"
+              value={talk}
+              onChange={(e) => setTalk(e.target.value)}
+            />
 
-          <textarea
-            rows={5}
-            className="w-full resize-none rounded-md border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-slate-400"
-            placeholder="What's happening?"
-            value={talk}
-            onChange={(e) => setTalk(e.target.value)}
-          />
+            {message && (
+              <p className={`mt-2 text-sm ${colour ? 'text-[#4b6f35]' : 'text-[#b22d3a]'}`}>
+                {message}
+              </p>
+            )}
 
-          {message && (
-            <p className={`mt-2 text-sm ${colour ? 'text-slate-300' : 'text-red-300'} `}>
-              {message}
-            </p>
-          )}
-
-          <button
-            className={`mt-4 w-full rounded-md py-2 font-medium transition-all
-        duration-500
-        ease-in-out bg-cyan-500 text-amber-50 cursor-pointer hover:bg-amber-50 hover:text-slate-950 `}
-            onClick={disable ? () => { } : () => handlePost()}
-          >
-            Post
-          </button>
-
+            <button
+              className="poke-button mt-4 w-full cursor-pointer py-2"
+              onClick={disable ? () => { } : () => handlePost()}
+            >
+              Post
+            </button>
+          </div>
         </div>
       </div>
-    </div>
+    </>
   )
 }

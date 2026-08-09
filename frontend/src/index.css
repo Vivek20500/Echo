@@ -1,9 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;500;700&family=VT323&display=swap');
 @import "tailwindcss";
+
 @theme {
-  --color-primary: #2e5bff;
-  --color-secondary: #121421;
-  --color-tertiary: #64748b;
-  --color-neutral: #0f172a;
+  --color-primary: #2e7d32;
+  --color-secondary: #f2c14e;
+  --color-tertiary: #4a86c5;
+  --color-neutral: #1d2c1d;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: 'Pixelify Sans', 'Trebuchet MS', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #8fd9ff 0%, #7cc5f5 35%, #6bb8d5 100%);
+  color: #102010;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
 }
 
 @keyframes page-in {
@@ -17,46 +41,332 @@
   }
 }
 
+@keyframes floaty {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes sparkle {
+  0% { opacity: 0; transform: scale(0.6); }
+  50% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
 .app-shell {
   min-height: 100vh;
-  background: #0f172a;
-  color: #f8fafc;
+  background: linear-gradient(180deg, #8fd9ff 0%, #7cc5f5 35%, #6bb8d5 100%);
+  color: #102010;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.app-shell::before,
+.app-shell::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.app-shell::before {
+  background-image: linear-gradient(rgba(255,255,255,0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.16) 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.12;
+}
+
+.app-shell::after {
+  background: radial-gradient(circle at top center, rgba(255,255,255,0.35), transparent 55%);
+  mix-blend-mode: screen;
 }
 
 .page-enter {
   animation: page-in 180ms ease-out both;
 }
 
+.game-panel {
+  position: relative;
+  border: 4px solid #233b1d;
+  background: linear-gradient(180deg, #f8f7de 0%, #e8efbc 100%);
+  box-shadow: inset -4px -4px 0 rgba(0,0,0,0.18), inset 4px 4px 0 rgba(255,255,255,0.54), 0 8px 0 rgba(35,59,29,0.2);
+}
+
+.game-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid #ffffff;
+  pointer-events: none;
+}
+
 .glass-panel {
-  border: 1px solid #1e293b;
-  background: #111827;
+  border: 4px solid #233b1d;
+  background: linear-gradient(180deg, #f8f7de 0%, #e8efbc 100%);
+  box-shadow: inset -4px -4px 0 rgba(0,0,0,0.18), inset 4px 4px 0 rgba(255,255,255,0.54), 0 8px 0 rgba(35,59,29,0.2);
 }
 
 .interactive-card {
-  transition: background-color 140ms ease, border-color 140ms ease;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
 }
 
 .interactive-card:hover {
-  border-color: #334155;
-  background-color: #172033;
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 6px 0 rgba(35,59,29,0.18);
+  background: rgba(255, 255, 255, 0.55);
 }
 
-.primary-button {
-  border-radius: 0.375rem;
-  background: #e2e8f0;
-  color: #0f172a;
-  font-weight: 600;
-  transition: background-color 140ms ease;
+.interactive-card:active {
+  transform: translateY(1px) scale(0.99);
 }
 
-.primary-button:hover {
-  background: #f8fafc;
+.primary-button,
+.poke-button {
+  border: 3px solid #233b1d;
+  background: linear-gradient(180deg, #ff6b6b 0%, #d94b57 100%);
+  color: #fff8db;
+  box-shadow: inset -2px -2px 0 rgba(0,0,0,0.25), inset 2px 2px 0 rgba(255,255,255,0.32);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: transform 120ms ease, box-shadow 120ms ease;
 }
 
-.primary-button:active {
-  background: #cbd5e1;
+.primary-button:hover,
+.poke-button:hover {
+  transform: translateY(-1px);
+  box-shadow: inset -2px -2px 0 rgba(0,0,0,0.25), inset 2px 2px 0 rgba(255,255,255,0.32), 0 4px 0 rgba(35,59,29,0.2);
+}
+
+.primary-button:active,
+.poke-button:active {
+  transform: translateY(2px);
+  box-shadow: inset -1px -1px 0 rgba(0,0,0,0.2);
+}
+
+.secondary-button {
+  border: 3px solid #233b1d;
+  background: linear-gradient(180deg, #7fc8ff 0%, #4f8ec7 100%);
+  color: #fefef5;
+  box-shadow: inset -2px -2px 0 rgba(0,0,0,0.2), inset 2px 2px 0 rgba(255,255,255,0.38);
 }
 
 .auth-panel {
   animation: page-in 180ms ease-out both;
+}
+
+.pixel-title {
+  font-family: 'Press Start 2P', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pixel-text {
+  font-family: 'Pixelify Sans', sans-serif;
+}
+
+.pixel-label {
+  font-family: 'VT323', monospace;
+  letter-spacing: 0.04em;
+}
+
+.scene-clouds,
+.scene-grass,
+.scene-stars,
+.scene-pokeball {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.scene-clouds {
+  top: 80px;
+  left: -40px;
+  width: 220px;
+  height: 80px;
+  background: radial-gradient(circle at 20px 30px, rgba(255,255,255,0.9) 8px, transparent 9px), radial-gradient(circle at 55px 27px, rgba(255,255,255,0.85) 10px, transparent 11px), radial-gradient(circle at 90px 32px, rgba(255,255,255,0.95) 12px, transparent 13px), linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.2));
+  border-radius: 999px;
+  opacity: 0.7;
+  animation: floaty 8s ease-in-out infinite;
+}
+
+.scene-grass {
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 130px;
+  background-image: linear-gradient(90deg, transparent 0 24px, rgba(47,126,51,0.5) 24px 48px), linear-gradient(180deg, rgba(90,192,79,0.9), rgba(51,128,56,0.9));
+  background-size: 48px 48px;
+  opacity: 0.9;
+}
+
+
+.sprite-glow {
+  position: relative;
+}
+
+.sprite-glow::after {
+  content: '✨';
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  animation: sparkle 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Common Pokémon styling */
+.scene-pokemon {
+  position: fixed;
+  width: 96px;
+  height: 96px;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  image-rendering: pixelated;
+
+  pointer-events: none;
+  z-index: 2;
+
+  animation-name: floaty;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+
+/* =========================
+   POKÉMON SCENES
+   ========================= */
+
+/* Butterfree */
+.scene-butterfree {
+  bottom: 260px;
+  right: 80px;
+
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/12.gif");
+
+  width: 100px;
+  height: 100px;
+
+}
+
+
+/* Pikachu */
+.scene-pikachu {
+  bottom: 115px;
+  left: 100px;
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif");
+
+  width: 90px;
+  height: 90px;
+
+}
+
+/* Squirtle */
+.scene-squirtle {
+  bottom: 90px;
+  left: 150px;
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/7.gif");
+
+  width: 90px;
+  height: 90px;
+
+}
+
+
+/* Bulbasaur */
+.scene-bulbasaur {
+  bottom: 100px;
+  left: 10px;
+  transform:rotateY(180deg);
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/1.gif");
+
+  width: 90px;
+  height: 90px;
+
+}
+
+
+/* Charmander */
+.scene-charmander {
+  bottom: 50px;
+  left: 50px;
+  transform:rotateY(180deg);
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/4.gif");
+
+  width: 90px;
+  height: 90px;
+
+}
+
+
+
+
+/* Snorlax */
+.scene-snorlax {
+  bottom: 70px;
+  right: 10px;
+
+  scale: 2.2;
+
+  rotate: 15deg;
+  
+
+  background-image: url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/143.gif");
+
+  width: 125px;
+  height: 125px;
+
+}
+
+/* =========================
+   FLOATING ANIMATION
+   ========================= */
+
+@keyframes flyAround {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(30px, -15px);
+  }
+
+  50% {
+    transform: translate(60px, 0);
+  }
+
+  75% {
+    transform: translate(30px, 15px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.scene-pidgey,
+.scene-butterfree,
+.scene-mew {
+  animation-name: flyAround;
+  animation-duration: 7s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
 }
