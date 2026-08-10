@@ -7,7 +7,7 @@ function Test() {
     <Header/>
     <div className='page-enter flex min-h-screen items-center justify-center px-4'>
       <div className='rounded-lg p-6 text-center glass-panel'>
-        <div className='text-3xl font-semibold text-white'>THIS IS TESTTT</div>
+        <div className='text-3xl font-semibold text-[#183618]'>THIS IS TESTTT</div>
       </div>
     </div>
     </>

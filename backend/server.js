@@ -17,7 +17,7 @@ import scrollController from "./controllers/scrollController.js";
 import viewpostController from "./controllers/viewpostController.js";
 import {myProfileController,otherProfileController} from "./controllers/profileController.js";
 import searchController from "./controllers/searchController.js";
-import pokeContoller from "./controllers/pokeController.js"
+import {shopController,purchaseController} from "./controllers/shopController.js";
 
 
 dotenv.config();
@@ -76,6 +76,7 @@ app.post("/register",async (req,res)=>{
 
 app.post("/login",async(req,res)=>{
     const {email,password}=req.body
+    console.log("got ittt")
 
     try{
         const userExist=await User.findOne({email})
@@ -129,6 +130,19 @@ app.get("/viewpost/:id",viewpostController)
 
 
 app.get("/me",myProfileController)
+
+app.get("/coins",async (req,res)=>{
+    const token=req.headers.authorization?.split(" ")[1]
+    const decoded=jwt.verify(token,'thisisareallyreallyhardcode')
+    const user=await User.findById(decoded.id)
+    res.status(200).json({
+        pokeCoins:user.pokeCoins
+    })
+})
+
+app.get("/shop",shopController)
+app.post("/shop/purchase",auth,purchaseController)
+
 app.get("/user/:id",otherProfileController)
 
 
@@ -143,7 +157,15 @@ app.get("/stats",async (req,res)=>{
 })
 
 
-// app.get("/test",pokeContoller)
+app.get("/test",async (req,res)=>{
+    const testt=[1,2,3,4,23,5,6,7,8,9,10]
+    const test2=[1,2,3,4]
+    testt.map((item)=>{
+        if (test2.includes(item)){
+            console.log(item)
+        }
+    })
+})
 
 
 

@@ -29,7 +29,7 @@ const userSchema=new mongoose.Schema(
             type:[String],
             default:[]
         },
-        pokeballs:{
+        pokeCoins:{
             type:Number,
             required:true,
             default:0

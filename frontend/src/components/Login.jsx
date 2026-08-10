@@ -29,7 +29,7 @@ function Login() {
       navigate('/home')
 
     }catch(err){
-      setMessage(err.response.data.msg)
+      setMessage(err)
     }
   }
 

@@ -7,6 +7,7 @@ import Error from './components/Error.jsx'
 import Home from './components/Home.jsx'
 import Myprofile from './components/Myprofile.jsx'
 import Userprofile from './components/Userprofile.jsx'
+import Shop from './components/Shop.jsx'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import ProtectedRoute from './components/utils/ProtectedRoute.jsx'
 import { useEffect, useState } from 'react'
@@ -44,6 +45,7 @@ function App() {
             <Route path="/post/:id" element={<Post />} />
             <Route path="/user/:id" element={<Userprofile />} />
             <Route path="/me" element={<Myprofile />} />
+            <Route path="/shop" element={<Shop />} />
           </Route>
 
           <Route path='*' element={<Error />} />

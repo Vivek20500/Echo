@@ -24,13 +24,13 @@ const likeController =async (req,res)=>{
         decoded.id,
         { $inc: { 
             likeCounts: 1, 
-            experience: 2 
+            experience: 2,
+            pokeCoins: 20
         } },
         { returnDocument: "after" }
     )
     const userData = await User.findById(decoded.id);
     const currLevel = Math.floor(Math.pow(userData.experience, 1/1.83575))+1
-    console.log("Current Level:", currLevel, "User Level:", userData.level);
     if (currLevel !== userData.level)  {
         await User.findByIdAndUpdate(
             decoded.id,

@@ -1,0 +1,2427 @@
+[
+    {
+        "id": 1,
+        "name": "bulbasaur",
+        "height": 7,
+        "weight": 69,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "overgrow",
+            "chlorophyll"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/1.gif"
+    },
+    {
+        "id": 2,
+        "name": "ivysaur",
+        "height": 10,
+        "weight": 130,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "overgrow",
+            "chlorophyll"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/2.gif"
+    },
+    {
+        "id": 3,
+        "name": "venusaur",
+        "height": 20,
+        "weight": 1000,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "overgrow",
+            "chlorophyll"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/3.gif"
+    },
+    {
+        "id": 4,
+        "name": "charmander",
+        "height": 6,
+        "weight": 85,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "blaze",
+            "solar-power"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/4.gif"
+    },
+    {
+        "id": 5,
+        "name": "charmeleon",
+        "height": 11,
+        "weight": 190,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "blaze",
+            "solar-power"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/5.gif"
+    },
+    {
+        "id": 6,
+        "name": "charizard",
+        "height": 17,
+        "weight": 905,
+        "types": [
+            "fire",
+            "flying"
+        ],
+        "abilities": [
+            "blaze",
+            "solar-power"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif"
+    },
+    {
+        "id": 7,
+        "name": "squirtle",
+        "height": 5,
+        "weight": 90,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "torrent",
+            "rain-dish"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/7.gif"
+    },
+    {
+        "id": 8,
+        "name": "wartortle",
+        "height": 10,
+        "weight": 225,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "torrent",
+            "rain-dish"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/8.gif"
+    },
+    {
+        "id": 9,
+        "name": "blastoise",
+        "height": 16,
+        "weight": 855,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "torrent",
+            "rain-dish"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/9.gif"
+    },
+    {
+        "id": 10,
+        "name": "caterpie",
+        "height": 3,
+        "weight": 29,
+        "types": [
+            "bug"
+        ],
+        "abilities": [
+            "shield-dust",
+            "run-away"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10.gif"
+    },
+    {
+        "id": 11,
+        "name": "metapod",
+        "height": 7,
+        "weight": 99,
+        "types": [
+            "bug"
+        ],
+        "abilities": [
+            "shed-skin"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/11.gif"
+    },
+    {
+        "id": 12,
+        "name": "butterfree",
+        "height": 11,
+        "weight": 320,
+        "types": [
+            "bug",
+            "flying"
+        ],
+        "abilities": [
+            "compound-eyes",
+            "tinted-lens"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/12.gif"
+    },
+    {
+        "id": 13,
+        "name": "weedle",
+        "height": 3,
+        "weight": 32,
+        "types": [
+            "bug",
+            "poison"
+        ],
+        "abilities": [
+            "shield-dust",
+            "run-away"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/13.gif"
+    },
+    {
+        "id": 14,
+        "name": "kakuna",
+        "height": 6,
+        "weight": 100,
+        "types": [
+            "bug",
+            "poison"
+        ],
+        "abilities": [
+            "shed-skin"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/14.gif"
+    },
+    {
+        "id": 15,
+        "name": "beedrill",
+        "height": 10,
+        "weight": 295,
+        "types": [
+            "bug",
+            "poison"
+        ],
+        "abilities": [
+            "swarm",
+            "sniper"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/15.gif"
+    },
+    {
+        "id": 16,
+        "name": "pidgey",
+        "height": 3,
+        "weight": 18,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "keen-eye",
+            "tangled-feet",
+            "big-pecks"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/16.gif"
+    },
+    {
+        "id": 17,
+        "name": "pidgeotto",
+        "height": 11,
+        "weight": 300,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "keen-eye",
+            "tangled-feet",
+            "big-pecks"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/17.gif"
+    },
+    {
+        "id": 18,
+        "name": "pidgeot",
+        "height": 15,
+        "weight": 395,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "keen-eye",
+            "tangled-feet",
+            "big-pecks"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/18.gif"
+    },
+    {
+        "id": 19,
+        "name": "rattata",
+        "height": 3,
+        "weight": 35,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "run-away",
+            "guts",
+            "hustle"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/19.gif"
+    },
+    {
+        "id": 20,
+        "name": "raticate",
+        "height": 7,
+        "weight": 185,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "run-away",
+            "guts",
+            "hustle"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/20.gif"
+    },
+    {
+        "id": 21,
+        "name": "spearow",
+        "height": 3,
+        "weight": 20,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "keen-eye",
+            "sniper"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/21.gif"
+    },
+    {
+        "id": 22,
+        "name": "fearow",
+        "height": 12,
+        "weight": 380,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "keen-eye",
+            "sniper"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/22.gif"
+    },
+    {
+        "id": 23,
+        "name": "ekans",
+        "height": 20,
+        "weight": 69,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "intimidate",
+            "shed-skin",
+            "unnerve"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/23.gif"
+    },
+    {
+        "id": 24,
+        "name": "arbok",
+        "height": 35,
+        "weight": 650,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "intimidate",
+            "shed-skin",
+            "unnerve"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/24.gif"
+    },
+    {
+        "id": 25,
+        "name": "pikachu",
+        "height": 4,
+        "weight": 60,
+        "types": [
+            "electric"
+        ],
+        "abilities": [
+            "static",
+            "lightning-rod"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif"
+    },
+    {
+        "id": 26,
+        "name": "raichu",
+        "height": 8,
+        "weight": 300,
+        "types": [
+            "electric"
+        ],
+        "abilities": [
+            "static",
+            "lightning-rod"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/26.gif"
+    },
+    {
+        "id": 27,
+        "name": "sandshrew",
+        "height": 6,
+        "weight": 120,
+        "types": [
+            "ground"
+        ],
+        "abilities": [
+            "sand-veil",
+            "sand-rush"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/27.gif"
+    },
+    {
+        "id": 28,
+        "name": "sandslash",
+        "height": 10,
+        "weight": 295,
+        "types": [
+            "ground"
+        ],
+        "abilities": [
+            "sand-veil",
+            "sand-rush"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/28.gif"
+    },
+    {
+        "id": 29,
+        "name": "nidoran-f",
+        "height": 4,
+        "weight": 70,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "poison-point",
+            "rivalry",
+            "hustle"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/29.gif"
+    },
+    {
+        "id": 30,
+        "name": "nidorina",
+        "height": 8,
+        "weight": 200,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "poison-point",
+            "rivalry",
+            "hustle"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/30.gif"
+    },
+    {
+        "id": 31,
+        "name": "nidoqueen",
+        "height": 13,
+        "weight": 600,
+        "types": [
+            "poison",
+            "ground"
+        ],
+        "abilities": [
+            "poison-point",
+            "rivalry",
+            "sheer-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/31.gif"
+    },
+    {
+        "id": 32,
+        "name": "nidoran-m",
+        "height": 5,
+        "weight": 90,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "poison-point",
+            "rivalry",
+            "hustle"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/32.gif"
+    },
+    {
+        "id": 33,
+        "name": "nidorino",
+        "height": 9,
+        "weight": 195,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "poison-point",
+            "rivalry",
+            "hustle"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/33.gif"
+    },
+    {
+        "id": 34,
+        "name": "nidoking",
+        "height": 14,
+        "weight": 620,
+        "types": [
+            "poison",
+            "ground"
+        ],
+        "abilities": [
+            "poison-point",
+            "rivalry",
+            "sheer-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/34.gif"
+    },
+    {
+        "id": 35,
+        "name": "clefairy",
+        "height": 6,
+        "weight": 75,
+        "types": [
+            "fairy"
+        ],
+        "abilities": [
+            "cute-charm",
+            "magic-guard",
+            "friend-guard"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/35.gif"
+    },
+    {
+        "id": 36,
+        "name": "clefable",
+        "height": 13,
+        "weight": 400,
+        "types": [
+            "fairy"
+        ],
+        "abilities": [
+            "cute-charm",
+            "magic-guard",
+            "unaware"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/36.gif"
+    },
+    {
+        "id": 37,
+        "name": "vulpix",
+        "height": 6,
+        "weight": 99,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "flash-fire",
+            "drought"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/37.gif"
+    },
+    {
+        "id": 38,
+        "name": "ninetales",
+        "height": 11,
+        "weight": 199,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "flash-fire",
+            "drought"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/38.gif"
+    },
+    {
+        "id": 39,
+        "name": "jigglypuff",
+        "height": 5,
+        "weight": 55,
+        "types": [
+            "normal",
+            "fairy"
+        ],
+        "abilities": [
+            "cute-charm",
+            "competitive",
+            "friend-guard"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/39.gif"
+    },
+    {
+        "id": 40,
+        "name": "wigglytuff",
+        "height": 10,
+        "weight": 120,
+        "types": [
+            "normal",
+            "fairy"
+        ],
+        "abilities": [
+            "cute-charm",
+            "competitive",
+            "frisk"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/40.gif"
+    },
+    {
+        "id": 41,
+        "name": "zubat",
+        "height": 8,
+        "weight": 75,
+        "types": [
+            "poison",
+            "flying"
+        ],
+        "abilities": [
+            "inner-focus",
+            "infiltrator"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/41.gif"
+    },
+    {
+        "id": 42,
+        "name": "golbat",
+        "height": 16,
+        "weight": 550,
+        "types": [
+            "poison",
+            "flying"
+        ],
+        "abilities": [
+            "inner-focus",
+            "infiltrator"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/42.gif"
+    },
+    {
+        "id": 43,
+        "name": "oddish",
+        "height": 5,
+        "weight": 54,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "run-away"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/43.gif"
+    },
+    {
+        "id": 44,
+        "name": "gloom",
+        "height": 8,
+        "weight": 86,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "stench"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/44.gif"
+    },
+    {
+        "id": 45,
+        "name": "vileplume",
+        "height": 12,
+        "weight": 186,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "effect-spore"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/45.gif"
+    },
+    {
+        "id": 46,
+        "name": "paras",
+        "height": 3,
+        "weight": 54,
+        "types": [
+            "bug",
+            "grass"
+        ],
+        "abilities": [
+            "effect-spore",
+            "dry-skin",
+            "damp"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/46.gif"
+    },
+    {
+        "id": 47,
+        "name": "parasect",
+        "height": 10,
+        "weight": 295,
+        "types": [
+            "bug",
+            "grass"
+        ],
+        "abilities": [
+            "effect-spore",
+            "dry-skin",
+            "damp"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/47.gif"
+    },
+    {
+        "id": 48,
+        "name": "venonat",
+        "height": 10,
+        "weight": 300,
+        "types": [
+            "bug",
+            "poison"
+        ],
+        "abilities": [
+            "compound-eyes",
+            "tinted-lens",
+            "run-away"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/48.gif"
+    },
+    {
+        "id": 49,
+        "name": "venomoth",
+        "height": 15,
+        "weight": 125,
+        "types": [
+            "bug",
+            "poison"
+        ],
+        "abilities": [
+            "shield-dust",
+            "tinted-lens",
+            "wonder-skin"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/49.gif"
+    },
+    {
+        "id": 50,
+        "name": "diglett",
+        "height": 2,
+        "weight": 8,
+        "types": [
+            "ground"
+        ],
+        "abilities": [
+            "sand-veil",
+            "arena-trap",
+            "sand-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/50.gif"
+    },
+    {
+        "id": 51,
+        "name": "dugtrio",
+        "height": 7,
+        "weight": 333,
+        "types": [
+            "ground"
+        ],
+        "abilities": [
+            "sand-veil",
+            "arena-trap",
+            "sand-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/51.gif"
+    },
+    {
+        "id": 52,
+        "name": "meowth",
+        "height": 4,
+        "weight": 42,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "pickup",
+            "technician",
+            "unnerve"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/52.gif"
+    },
+    {
+        "id": 53,
+        "name": "persian",
+        "height": 10,
+        "weight": 320,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "limber",
+            "technician",
+            "unnerve"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/53.gif"
+    },
+    {
+        "id": 54,
+        "name": "psyduck",
+        "height": 8,
+        "weight": 196,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "damp",
+            "cloud-nine",
+            "swift-swim"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/54.gif"
+    },
+    {
+        "id": 55,
+        "name": "golduck",
+        "height": 17,
+        "weight": 766,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "damp",
+            "cloud-nine",
+            "swift-swim"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/55.gif"
+    },
+    {
+        "id": 56,
+        "name": "mankey",
+        "height": 5,
+        "weight": 280,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "vital-spirit",
+            "anger-point",
+            "defiant"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/56.gif"
+    },
+    {
+        "id": 57,
+        "name": "primeape",
+        "height": 10,
+        "weight": 320,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "vital-spirit",
+            "anger-point",
+            "defiant"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/57.gif"
+    },
+    {
+        "id": 58,
+        "name": "growlithe",
+        "height": 7,
+        "weight": 190,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "intimidate",
+            "flash-fire",
+            "justified"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/58.gif"
+    },
+    {
+        "id": 59,
+        "name": "arcanine",
+        "height": 19,
+        "weight": 1550,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "intimidate",
+            "flash-fire",
+            "justified"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/59.gif"
+    },
+    {
+        "id": 60,
+        "name": "poliwag",
+        "height": 6,
+        "weight": 124,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "water-absorb",
+            "damp",
+            "swift-swim"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/60.gif"
+    },
+    {
+        "id": 61,
+        "name": "poliwhirl",
+        "height": 10,
+        "weight": 200,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "water-absorb",
+            "damp",
+            "swift-swim"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/61.gif"
+    },
+    {
+        "id": 62,
+        "name": "poliwrath",
+        "height": 13,
+        "weight": 540,
+        "types": [
+            "water",
+            "fighting"
+        ],
+        "abilities": [
+            "water-absorb",
+            "damp",
+            "swift-swim"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/62.gif"
+    },
+    {
+        "id": 63,
+        "name": "abra",
+        "height": 9,
+        "weight": 195,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "synchronize",
+            "inner-focus",
+            "magic-guard"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/63.gif"
+    },
+    {
+        "id": 64,
+        "name": "kadabra",
+        "height": 13,
+        "weight": 565,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "synchronize",
+            "inner-focus",
+            "magic-guard"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/64.gif"
+    },
+    {
+        "id": 65,
+        "name": "alakazam",
+        "height": 15,
+        "weight": 480,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "synchronize",
+            "inner-focus",
+            "magic-guard"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/65.gif"
+    },
+    {
+        "id": 66,
+        "name": "machop",
+        "height": 8,
+        "weight": 195,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "guts",
+            "no-guard",
+            "steadfast"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/66.gif"
+    },
+    {
+        "id": 67,
+        "name": "machoke",
+        "height": 15,
+        "weight": 705,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "guts",
+            "no-guard",
+            "steadfast"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/67.gif"
+    },
+    {
+        "id": 68,
+        "name": "machamp",
+        "height": 16,
+        "weight": 1300,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "guts",
+            "no-guard",
+            "steadfast"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/68.gif"
+    },
+    {
+        "id": 69,
+        "name": "bellsprout",
+        "height": 7,
+        "weight": 40,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "gluttony"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/69.gif"
+    },
+    {
+        "id": 70,
+        "name": "weepinbell",
+        "height": 10,
+        "weight": 64,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "gluttony"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/70.gif"
+    },
+    {
+        "id": 71,
+        "name": "victreebel",
+        "height": 17,
+        "weight": 155,
+        "types": [
+            "grass",
+            "poison"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "gluttony"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/71.gif"
+    },
+    {
+        "id": 72,
+        "name": "tentacool",
+        "height": 9,
+        "weight": 455,
+        "types": [
+            "water",
+            "poison"
+        ],
+        "abilities": [
+            "clear-body",
+            "liquid-ooze",
+            "rain-dish"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/72.gif"
+    },
+    {
+        "id": 73,
+        "name": "tentacruel",
+        "height": 16,
+        "weight": 550,
+        "types": [
+            "water",
+            "poison"
+        ],
+        "abilities": [
+            "clear-body",
+            "liquid-ooze",
+            "rain-dish"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/73.gif"
+    },
+    {
+        "id": 74,
+        "name": "geodude",
+        "height": 4,
+        "weight": 200,
+        "types": [
+            "rock",
+            "ground"
+        ],
+        "abilities": [
+            "rock-head",
+            "sturdy",
+            "sand-veil"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/74.gif"
+    },
+    {
+        "id": 75,
+        "name": "graveler",
+        "height": 10,
+        "weight": 1050,
+        "types": [
+            "rock",
+            "ground"
+        ],
+        "abilities": [
+            "rock-head",
+            "sturdy",
+            "sand-veil"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/75.gif"
+    },
+    {
+        "id": 76,
+        "name": "golem",
+        "height": 14,
+        "weight": 3000,
+        "types": [
+            "rock",
+            "ground"
+        ],
+        "abilities": [
+            "rock-head",
+            "sturdy",
+            "sand-veil"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/76.gif"
+    },
+    {
+        "id": 77,
+        "name": "ponyta",
+        "height": 10,
+        "weight": 300,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "run-away",
+            "flash-fire",
+            "flame-body"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/77.gif"
+    },
+    {
+        "id": 78,
+        "name": "rapidash",
+        "height": 17,
+        "weight": 950,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "run-away",
+            "flash-fire",
+            "flame-body"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/78.gif"
+    },
+    {
+        "id": 79,
+        "name": "slowpoke",
+        "height": 12,
+        "weight": 360,
+        "types": [
+            "water",
+            "psychic"
+        ],
+        "abilities": [
+            "oblivious",
+            "own-tempo",
+            "regenerator"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/79.gif"
+    },
+    {
+        "id": 80,
+        "name": "slowbro",
+        "height": 16,
+        "weight": 785,
+        "types": [
+            "water",
+            "psychic"
+        ],
+        "abilities": [
+            "oblivious",
+            "own-tempo",
+            "regenerator"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/80.gif"
+    },
+    {
+        "id": 81,
+        "name": "magnemite",
+        "height": 3,
+        "weight": 60,
+        "types": [
+            "electric",
+            "steel"
+        ],
+        "abilities": [
+            "magnet-pull",
+            "sturdy",
+            "analytic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/81.gif"
+    },
+    {
+        "id": 82,
+        "name": "magneton",
+        "height": 10,
+        "weight": 600,
+        "types": [
+            "electric",
+            "steel"
+        ],
+        "abilities": [
+            "magnet-pull",
+            "sturdy",
+            "analytic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/82.gif"
+    },
+    {
+        "id": 83,
+        "name": "farfetchd",
+        "height": 8,
+        "weight": 150,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "keen-eye",
+            "inner-focus",
+            "defiant"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/83.gif"
+    },
+    {
+        "id": 84,
+        "name": "doduo",
+        "height": 14,
+        "weight": 392,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "run-away",
+            "early-bird",
+            "tangled-feet"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/84.gif"
+    },
+    {
+        "id": 85,
+        "name": "dodrio",
+        "height": 18,
+        "weight": 852,
+        "types": [
+            "normal",
+            "flying"
+        ],
+        "abilities": [
+            "run-away",
+            "early-bird",
+            "tangled-feet"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/85.gif"
+    },
+    {
+        "id": 86,
+        "name": "seel",
+        "height": 11,
+        "weight": 900,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "thick-fat",
+            "hydration",
+            "ice-body"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/86.gif"
+    },
+    {
+        "id": 87,
+        "name": "dewgong",
+        "height": 17,
+        "weight": 1200,
+        "types": [
+            "water",
+            "ice"
+        ],
+        "abilities": [
+            "thick-fat",
+            "hydration",
+            "ice-body"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/87.gif"
+    },
+    {
+        "id": 88,
+        "name": "grimer",
+        "height": 9,
+        "weight": 300,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "stench",
+            "sticky-hold",
+            "poison-touch"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/88.gif"
+    },
+    {
+        "id": 89,
+        "name": "muk",
+        "height": 12,
+        "weight": 300,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "stench",
+            "sticky-hold",
+            "poison-touch"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/89.gif"
+    },
+    {
+        "id": 90,
+        "name": "shellder",
+        "height": 3,
+        "weight": 40,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "shell-armor",
+            "skill-link",
+            "overcoat"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/90.gif"
+    },
+    {
+        "id": 91,
+        "name": "cloyster",
+        "height": 15,
+        "weight": 1325,
+        "types": [
+            "water",
+            "ice"
+        ],
+        "abilities": [
+            "shell-armor",
+            "skill-link",
+            "overcoat"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/91.gif"
+    },
+    {
+        "id": 92,
+        "name": "gastly",
+        "height": 13,
+        "weight": 1,
+        "types": [
+            "ghost",
+            "poison"
+        ],
+        "abilities": [
+            "levitate"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/92.gif"
+    },
+    {
+        "id": 93,
+        "name": "haunter",
+        "height": 16,
+        "weight": 1,
+        "types": [
+            "ghost",
+            "poison"
+        ],
+        "abilities": [
+            "levitate"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/93.gif"
+    },
+    {
+        "id": 94,
+        "name": "gengar",
+        "height": 15,
+        "weight": 405,
+        "types": [
+            "ghost",
+            "poison"
+        ],
+        "abilities": [
+            "cursed-body"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif"
+    },
+    {
+        "id": 95,
+        "name": "onix",
+        "height": 88,
+        "weight": 2100,
+        "types": [
+            "rock",
+            "ground"
+        ],
+        "abilities": [
+            "rock-head",
+            "sturdy",
+            "weak-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/95.gif"
+    },
+    {
+        "id": 96,
+        "name": "drowzee",
+        "height": 10,
+        "weight": 324,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "insomnia",
+            "forewarn",
+            "inner-focus"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/96.gif"
+    },
+    {
+        "id": 97,
+        "name": "hypno",
+        "height": 16,
+        "weight": 756,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "insomnia",
+            "forewarn",
+            "inner-focus"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/97.gif"
+    },
+    {
+        "id": 98,
+        "name": "krabby",
+        "height": 4,
+        "weight": 65,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "hyper-cutter",
+            "shell-armor",
+            "sheer-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/98.gif"
+    },
+    {
+        "id": 99,
+        "name": "kingler",
+        "height": 13,
+        "weight": 600,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "hyper-cutter",
+            "shell-armor",
+            "sheer-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/99.gif"
+    },
+    {
+        "id": 100,
+        "name": "voltorb",
+        "height": 5,
+        "weight": 104,
+        "types": [
+            "electric"
+        ],
+        "abilities": [
+            "soundproof",
+            "static",
+            "aftermath"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/100.gif"
+    },
+    {
+        "id": 101,
+        "name": "electrode",
+        "height": 12,
+        "weight": 666,
+        "types": [
+            "electric"
+        ],
+        "abilities": [
+            "soundproof",
+            "static",
+            "aftermath"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/101.gif"
+    },
+    {
+        "id": 102,
+        "name": "exeggcute",
+        "height": 4,
+        "weight": 25,
+        "types": [
+            "grass",
+            "psychic"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "harvest"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/102.gif"
+    },
+    {
+        "id": 103,
+        "name": "exeggutor",
+        "height": 20,
+        "weight": 1200,
+        "types": [
+            "grass",
+            "psychic"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "harvest"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/103.gif"
+    },
+    {
+        "id": 104,
+        "name": "cubone",
+        "height": 4,
+        "weight": 65,
+        "types": [
+            "ground"
+        ],
+        "abilities": [
+            "rock-head",
+            "lightning-rod",
+            "battle-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/104.gif"
+    },
+    {
+        "id": 105,
+        "name": "marowak",
+        "height": 10,
+        "weight": 450,
+        "types": [
+            "ground"
+        ],
+        "abilities": [
+            "rock-head",
+            "lightning-rod",
+            "battle-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/105.gif"
+    },
+    {
+        "id": 106,
+        "name": "hitmonlee",
+        "height": 15,
+        "weight": 498,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "limber",
+            "reckless",
+            "unburden"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/106.gif"
+    },
+    {
+        "id": 107,
+        "name": "hitmonchan",
+        "height": 14,
+        "weight": 502,
+        "types": [
+            "fighting"
+        ],
+        "abilities": [
+            "keen-eye",
+            "iron-fist",
+            "inner-focus"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/107.gif"
+    },
+    {
+        "id": 108,
+        "name": "lickitung",
+        "height": 12,
+        "weight": 655,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "own-tempo",
+            "oblivious",
+            "cloud-nine"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/108.gif"
+    },
+    {
+        "id": 109,
+        "name": "koffing",
+        "height": 6,
+        "weight": 10,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "levitate",
+            "neutralizing-gas",
+            "stench"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/109.gif"
+    },
+    {
+        "id": 110,
+        "name": "weezing",
+        "height": 12,
+        "weight": 95,
+        "types": [
+            "poison"
+        ],
+        "abilities": [
+            "levitate",
+            "neutralizing-gas",
+            "stench"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/110.gif"
+    },
+    {
+        "id": 111,
+        "name": "rhyhorn",
+        "height": 10,
+        "weight": 1150,
+        "types": [
+            "ground",
+            "rock"
+        ],
+        "abilities": [
+            "lightning-rod",
+            "rock-head",
+            "reckless"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/111.gif"
+    },
+    {
+        "id": 112,
+        "name": "rhydon",
+        "height": 19,
+        "weight": 1200,
+        "types": [
+            "ground",
+            "rock"
+        ],
+        "abilities": [
+            "lightning-rod",
+            "rock-head",
+            "reckless"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/112.gif"
+    },
+    {
+        "id": 113,
+        "name": "chansey",
+        "height": 11,
+        "weight": 346,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "natural-cure",
+            "serene-grace",
+            "healer"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/113.gif"
+    },
+    {
+        "id": 114,
+        "name": "tangela",
+        "height": 10,
+        "weight": 350,
+        "types": [
+            "grass"
+        ],
+        "abilities": [
+            "chlorophyll",
+            "leaf-guard",
+            "regenerator"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/114.gif"
+    },
+    {
+        "id": 115,
+        "name": "kangaskhan",
+        "height": 22,
+        "weight": 800,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "early-bird",
+            "scrappy",
+            "inner-focus"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/115.gif"
+    },
+    {
+        "id": 116,
+        "name": "horsea",
+        "height": 4,
+        "weight": 80,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "sniper",
+            "damp"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/116.gif"
+    },
+    {
+        "id": 117,
+        "name": "seadra",
+        "height": 12,
+        "weight": 250,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "poison-point",
+            "sniper",
+            "damp"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/117.gif"
+    },
+    {
+        "id": 118,
+        "name": "goldeen",
+        "height": 6,
+        "weight": 150,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "water-veil",
+            "lightning-rod"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/118.gif"
+    },
+    {
+        "id": 119,
+        "name": "seaking",
+        "height": 13,
+        "weight": 390,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "water-veil",
+            "lightning-rod"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/119.gif"
+    },
+    {
+        "id": 120,
+        "name": "staryu",
+        "height": 8,
+        "weight": 345,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "illuminate",
+            "natural-cure",
+            "analytic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/120.gif"
+    },
+    {
+        "id": 121,
+        "name": "starmie",
+        "height": 11,
+        "weight": 800,
+        "types": [
+            "water",
+            "psychic"
+        ],
+        "abilities": [
+            "illuminate",
+            "natural-cure",
+            "analytic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/121.gif"
+    },
+    {
+        "id": 122,
+        "name": "mr-mime",
+        "height": 13,
+        "weight": 545,
+        "types": [
+            "psychic",
+            "fairy"
+        ],
+        "abilities": [
+            "soundproof",
+            "filter",
+            "technician"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/122.gif"
+    },
+    {
+        "id": 123,
+        "name": "scyther",
+        "height": 15,
+        "weight": 560,
+        "types": [
+            "bug",
+            "flying"
+        ],
+        "abilities": [
+            "swarm",
+            "technician",
+            "steadfast"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/123.gif"
+    },
+    {
+        "id": 124,
+        "name": "jynx",
+        "height": 14,
+        "weight": 406,
+        "types": [
+            "ice",
+            "psychic"
+        ],
+        "abilities": [
+            "oblivious",
+            "forewarn",
+            "dry-skin"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/124.gif"
+    },
+    {
+        "id": 125,
+        "name": "electabuzz",
+        "height": 11,
+        "weight": 300,
+        "types": [
+            "electric"
+        ],
+        "abilities": [
+            "static",
+            "vital-spirit"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/125.gif"
+    },
+    {
+        "id": 126,
+        "name": "magmar",
+        "height": 13,
+        "weight": 445,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "flame-body",
+            "vital-spirit"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/126.gif"
+    },
+    {
+        "id": 127,
+        "name": "pinsir",
+        "height": 15,
+        "weight": 550,
+        "types": [
+            "bug"
+        ],
+        "abilities": [
+            "hyper-cutter",
+            "mold-breaker",
+            "moxie"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/127.gif"
+    },
+    {
+        "id": 128,
+        "name": "tauros",
+        "height": 14,
+        "weight": 884,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "intimidate",
+            "anger-point",
+            "sheer-force"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/128.gif"
+    },
+    {
+        "id": 129,
+        "name": "magikarp",
+        "height": 9,
+        "weight": 100,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "rattled"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/129.gif"
+    },
+    {
+        "id": 130,
+        "name": "gyarados",
+        "height": 65,
+        "weight": 2350,
+        "types": [
+            "water",
+            "flying"
+        ],
+        "abilities": [
+            "intimidate",
+            "moxie"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/130.gif"
+    },
+    {
+        "id": 131,
+        "name": "lapras",
+        "height": 25,
+        "weight": 2200,
+        "types": [
+            "water",
+            "ice"
+        ],
+        "abilities": [
+            "water-absorb",
+            "shell-armor",
+            "hydration"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/131.gif"
+    },
+    {
+        "id": 132,
+        "name": "ditto",
+        "height": 3,
+        "weight": 40,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "limber",
+            "imposter"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/132.gif"
+    },
+    {
+        "id": 133,
+        "name": "eevee",
+        "height": 3,
+        "weight": 65,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "run-away",
+            "adaptability",
+            "anticipation"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif"
+    },
+    {
+        "id": 134,
+        "name": "vaporeon",
+        "height": 10,
+        "weight": 290,
+        "types": [
+            "water"
+        ],
+        "abilities": [
+            "water-absorb",
+            "hydration"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/134.gif"
+    },
+    {
+        "id": 135,
+        "name": "jolteon",
+        "height": 8,
+        "weight": 245,
+        "types": [
+            "electric"
+        ],
+        "abilities": [
+            "volt-absorb",
+            "quick-feet"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/135.gif"
+    },
+    {
+        "id": 136,
+        "name": "flareon",
+        "height": 9,
+        "weight": 250,
+        "types": [
+            "fire"
+        ],
+        "abilities": [
+            "flash-fire",
+            "guts"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/136.gif"
+    },
+    {
+        "id": 137,
+        "name": "porygon",
+        "height": 8,
+        "weight": 365,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "trace",
+            "download",
+            "analytic"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/137.gif"
+    },
+    {
+        "id": 138,
+        "name": "omanyte",
+        "height": 4,
+        "weight": 75,
+        "types": [
+            "rock",
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "shell-armor",
+            "weak-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/138.gif"
+    },
+    {
+        "id": 139,
+        "name": "omastar",
+        "height": 10,
+        "weight": 350,
+        "types": [
+            "rock",
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "shell-armor",
+            "weak-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/139.gif"
+    },
+    {
+        "id": 140,
+        "name": "kabuto",
+        "height": 5,
+        "weight": 115,
+        "types": [
+            "rock",
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "battle-armor",
+            "weak-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/140.gif"
+    },
+    {
+        "id": 141,
+        "name": "kabutops",
+        "height": 13,
+        "weight": 405,
+        "types": [
+            "rock",
+            "water"
+        ],
+        "abilities": [
+            "swift-swim",
+            "battle-armor",
+            "weak-armor"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/141.gif"
+    },
+    {
+        "id": 142,
+        "name": "aerodactyl",
+        "height": 18,
+        "weight": 590,
+        "types": [
+            "rock",
+            "flying"
+        ],
+        "abilities": [
+            "rock-head",
+            "pressure",
+            "unnerve"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/142.gif"
+    },
+    {
+        "id": 143,
+        "name": "snorlax",
+        "height": 21,
+        "weight": 4600,
+        "types": [
+            "normal"
+        ],
+        "abilities": [
+            "immunity",
+            "thick-fat",
+            "gluttony"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/143.gif"
+    },
+    {
+        "id": 144,
+        "name": "articuno",
+        "height": 17,
+        "weight": 554,
+        "types": [
+            "ice",
+            "flying"
+        ],
+        "abilities": [
+            "pressure",
+            "snow-cloak"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/144.gif"
+    },
+    {
+        "id": 145,
+        "name": "zapdos",
+        "height": 16,
+        "weight": 526,
+        "types": [
+            "electric",
+            "flying"
+        ],
+        "abilities": [
+            "pressure",
+            "static"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/145.gif"
+    },
+    {
+        "id": 146,
+        "name": "moltres",
+        "height": 20,
+        "weight": 600,
+        "types": [
+            "fire",
+            "flying"
+        ],
+        "abilities": [
+            "pressure",
+            "flame-body"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/146.gif"
+    },
+    {
+        "id": 147,
+        "name": "dratini",
+        "height": 18,
+        "weight": 33,
+        "types": [
+            "dragon"
+        ],
+        "abilities": [
+            "shed-skin",
+            "marvel-scale"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/147.gif"
+    },
+    {
+        "id": 148,
+        "name": "dragonair",
+        "height": 40,
+        "weight": 165,
+        "types": [
+            "dragon"
+        ],
+        "abilities": [
+            "shed-skin",
+            "marvel-scale"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/148.gif"
+    },
+    {
+        "id": 149,
+        "name": "dragonite",
+        "height": 22,
+        "weight": 2100,
+        "types": [
+            "dragon",
+            "flying"
+        ],
+        "abilities": [
+            "inner-focus",
+            "multiscale"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif"
+    },
+    {
+        "id": 150,
+        "name": "mewtwo",
+        "height": 20,
+        "weight": 1220,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "pressure",
+            "unnerve"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/150.gif"
+    },
+    {
+        "id": 151,
+        "name": "mew",
+        "height": 4,
+        "weight": 40,
+        "types": [
+            "psychic"
+        ],
+        "abilities": [
+            "synchronize"
+        ],
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
+        "gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/151.gif"
+    }
+]

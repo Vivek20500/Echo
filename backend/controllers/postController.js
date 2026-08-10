@@ -26,18 +26,32 @@ const createPost=async (req,res)=>{
                 views:0
             }
         )
+        console.log("Post Created")
         await Stats.findOneAndUpdate(
             {},
             { $inc: { totalPosts: 1 }},
             { returnDocument: "after" }
         )
+        console.log("Stats Updated")
         await User.findByIdAndUpdate(
             decoded.id,
             { $inc: { postCounts: 1,
-                 experience: 10 
-             } },
+                experience: 10,
+                pokeCoins: 100
+            } },
             { returnDocument: "after" }
         )
+        console.log("User Updated")
+        const userData = await User.findById(decoded.id);
+        const currLevel = Math.floor(Math.pow(userData.experience, 1/1.83575))+1
+        console.log("Current Level:", currLevel, "User Level:", userData.level);
+        if (currLevel !== userData.level)  {
+            await User.findByIdAndUpdate(
+                decoded.id,
+                { $set: { level: currLevel } },
+                { returnDocument: "after" }
+            )
+        }
 
         res.status(200).json({
             msg:"Post Uploaded",

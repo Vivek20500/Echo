@@ -13,6 +13,7 @@ function Myprofile() {
 
     const [userData, setUserData] = useState(null)
     const [posts, setPosts] = useState([])
+    const [ownedPokemon, setOwnedPokemon] = useState([])
     const [activeTab, setActiveTab] = useState('posts')
 
 
@@ -40,6 +41,19 @@ function Myprofile() {
                 const data = await response.data;
                 setUserData(data.user);
                 setPosts([...data.posts].sort((a, b) => new Date(b.time) - new Date(a.time)));
+                setOwnedPokemon(data.user.pokemon);
+
+                const result = []
+                pokedata.map(item => {
+                    data.user.pokemon.map(poke => {
+                        if (poke == item.id) {
+                            result.push(item)
+                        }
+                    })
+                });
+                // console.log("Owned Pokemon:", result);
+                setOwnedPokemon(result);
+                
             } catch (error) {
                 console.error('Error fetching user profile:', error);
             }
@@ -133,7 +147,7 @@ function Myprofile() {
                         )
                     ) : (
                         <div className="grid gap-2 pt-4 sm:grid-cols-4">
-                            {pokedata.slice(0, userData.level).map((pokemon) => (
+                            {ownedPokemon.map((pokemon) => (
                                 <div
                                     key={pokemon.id}
                                     onMouseEnter={() => setHoveredPokemon(pokemon.id)}

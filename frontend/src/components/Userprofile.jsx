@@ -17,6 +17,7 @@ function Userprofile() {
 
     const [userData, setUserData] = useState(null)
     const [posts, setPosts] = useState([])
+    const [ownedPokemon, setOwnedPokemon] = useState([])
 
     const formatDate = (value) => {
         if (!value) {
@@ -39,6 +40,20 @@ function Userprofile() {
                 const data = await response.data;
                 setUserData(data.user);
                 setPosts([...data.posts].sort((a, b) => new Date(b.time) - new Date(a.time)));
+
+                setOwnedPokemon(data.user.pokemon);
+
+                const result = []
+                pokedata.map(item => {
+                    data.user.pokemon.map(poke => {
+                        if (poke == item.id) {
+                            result.push(item)
+                        }
+                    })
+                });
+                // console.log("Owned Pokemon:", result);
+                setOwnedPokemon(result);
+
             } catch (error) {
                 console.error('Error fetching user profile:', error);
             }
@@ -61,6 +76,49 @@ function Userprofile() {
 
     const [hoveredPokemon, setHoveredPokemon] = useState(null);
     const [currLevel,setCurrLevel] = useState(0)
+    const collectedPokemon = userData?.pokemon
+        ? userData.pokemon
+            .map((pokemonId) => pokedata.find((pokemon) => String(pokemon.id) === String(pokemonId)))
+            .filter(Boolean)
+        : []
+    const postsTabContent = posts.length > 0 ? (
+        <div className="space-y-2 pt-4">
+            {posts.map((post) => (
+                <Link
+                    key={post._id}
+                    to={`/post/${post._id}`}
+                    className='interactive-card block border-4 border-[#233b1d] bg-[#fcfbe9] p-3 text-inherit'
+                >
+                    <p className="text-base font-medium text-[#183618]">{post.title}</p>
+                    <div className="mt-1 flex flex-wrap gap-3 text-sm text-[#4b6f35]">
+                        <p>Views: {post.views}</p>
+                        <p>Time: {formatDate(post.time)}</p>
+                    </div>
+                </Link>
+            ))}
+        </div>
+    ) : (
+        <p className="pt-4 text-sm text-[#4b6f35]">No posts available</p>
+    )
+
+    const pokemonTabContent = collectedPokemon.length > 0 ? (
+        <div className="grid gap-2 pt-4 sm:grid-cols-4">
+            {ownedPokemon.map((pokemon) => (
+                <div
+                    key={pokemon.id}
+                    onMouseEnter={() => setHoveredPokemon(pokemon.id)}
+                    onMouseLeave={() => setHoveredPokemon(null)}
+                    className="flex flex-col items-center justify-center gap-1 border-4 border-[#233b1d] bg-[#fcfbe9] px-4 py-3 text-sm font-medium text-[#183618] transition hover:bg-[#fff8db]"
+                >
+                    <img src={hoveredPokemon === pokemon.id ? pokemon.gif : pokemon.image} alt={pokemon.name} className="mb-2 h-25 w-20 transition duration-1000" />
+                    <div>{pokemon.types.join(', ')}</div>
+                    <div>{pokemon.name}</div>
+                </div>
+            ))}
+        </div>
+    ) : (
+        <p className="pt-4 text-sm text-[#4b6f35]">No Pokémon collected yet.</p>
+    )
 
     return (
         <>
@@ -137,42 +195,7 @@ function Userprofile() {
                                     Pokemon
                                 </button>
                             </div>
-                            {activeTab === 'posts' ? (
-                                posts.length > 0 ? (
-                                    <div className="space-y-2 pt-4">
-                                        {posts.map((post) => (
-                                            <Link
-                                                key={post._id}
-                                                to={`/post/${post._id}`}
-                                                className='interactive-card block border-4 border-[#233b1d] bg-[#fcfbe9] p-3 text-inherit'
-                                            >
-                                                <p className="text-base font-medium text-[#183618]">{post.title}</p>
-                                                <div className="mt-1 flex flex-wrap gap-3 text-sm text-[#4b6f35]">
-                                                    <p>Views: {post.views}</p>
-                                                    <p>Time: {formatDate(post.time)}</p>
-                                                </div>
-                                            </Link>
-                                        ))}
-                                    </div>
-                                ) : (
-                                    <p className="pt-4 text-sm text-[#4b6f35]">No posts available</p>
-                                )
-                            ) : (
-                                <div className="grid gap-2 pt-4 sm:grid-cols-4">
-                                    {pokedata.slice(0, userData.level).map((pokemon) => (
-                                        <div
-                                            key={pokemon.id}
-                                            onMouseEnter={() => setHoveredPokemon(pokemon.id)}
-                                            onMouseLeave={() => setHoveredPokemon(null)}
-                                            className="flex flex-col items-center justify-center gap-1 border-4 border-[#233b1d] bg-[#fcfbe9] px-4 py-3 text-sm font-medium text-[#183618] transition hover:bg-[#fff8db]"
-                                        >
-                                            <img src={hoveredPokemon === pokemon.id ? pokemon.gif : pokemon.image} alt={pokemon.name} className="mb-2 h-25 w-20 transition duration-1000" />
-                                            <div>{pokemon.types.join(', ')}</div>
-                                            <div>{pokemon.name}</div>
-                                        </div>
-                                    ))}
-                                </div>
-                            )}
+                            {activeTab === 'posts' ? postsTabContent : pokemonTabContent}
                         </section>
                     </div>
                 </div>
