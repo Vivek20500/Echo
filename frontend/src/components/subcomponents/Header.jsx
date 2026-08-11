@@ -11,7 +11,6 @@ import axios from 'axios'
 
 function Header() {
   const apiURL = import.meta.env.VITE_API_URL
-  const [pokeCoins, setPokeCoins] = useState(0);
 
   useEffect(() =>async () => {
     const response = await axios.get(`${apiURL}/coins`, {
@@ -19,8 +18,7 @@ function Header() {
         Authorization: `Bearer ${localStorage.getItem("token")}`
       }
     });
-    setPokeCoins(response.data.pokeCoins);
-  }, [pokeCoins]);
+  }, []);
 
 
   return (
@@ -51,10 +49,6 @@ function Header() {
           >
             Shop
           </Link>
-          <div className="my-3">
-            Coins: <span className='font-semibold text-[#183618]'>{pokeCoins}</span>
-
-          </div>
         </div>
       </div>
     </header>

@@ -9,6 +9,8 @@ function Shop() {
     const apiURL = import.meta.env.VITE_API_URL
     const [shopData, setShopData] = useState([])
     const [userCoins, setUserCoins] = useState(0)
+    const [pokeCoins, setPokeCoins] = useState(0);
+    
 
     const ownedPokemon = useMemo(() => {
         const unownedIds = new Set(shopData.map((item) => Number(item)))
@@ -43,7 +45,7 @@ function Shop() {
         setShowMessage(true);
 
         setTimeout(() => {
-        setShowMessage(false);
+            setShowMessage(false);
         }, 2500);
     }
 
@@ -54,7 +56,7 @@ function Shop() {
         }
         const token = localStorage.getItem("token");
         try {
-            const response = await axios.post(`${apiURL}/shop/purchase`, { pokemonId, cost },{
+            const response = await axios.post(`${apiURL}/shop/purchase`, { pokemonId, cost }, {
                 headers: {
                     Authorization: `Bearer ${token}`
                 }
@@ -67,17 +69,19 @@ function Shop() {
         }
     }
 
+    
+
     return (
         <>
             <Header />
-            <div className={`fixed left-1/2 top-0 z-50 w-lg -translate-x-1/2 border-4 border-[#233b1d] bg-[#f25a5a] p-4 text-white sm:p-6 transition-transform duration-150 ease-out ${showMessage? "translate-y-0": "-translate-y-full"}`}>
+            <div className={`fixed left-1/2 top-0 z-50 w-lg -translate-x-1/2 border-4 border-[#233b1d] bg-[#f25a5a] p-4 text-white sm:p-6 transition-transform duration-150 ease-out ${showMessage ? "translate-y-0" : "-translate-y-full"}`}>
                 <p>
                     You don't have enough coins to purchase this Pokémon.
                 </p>
             </div>
             <main className="page-enter relative z-10 mx-auto w-full max-w-4xl space-y-4 p-3 sm:p-6">
                 <section className="game-panel overflow-hidden rounded-2xl">
-                    <div className="relative overflow-hidden border-b-4 border-[#233b1d] bg-[#7ccf63] px-2 py-2 ">
+                    <div className="relative overflow-hidden border-b-4 border-[#233b1d] bg-[#7ccf63] px-2 py-2 flex flex-col gap-2 flex-row items-center justify-between sm:px-4 sm:py-3">
 
                         <div className="relative flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
 
@@ -87,6 +91,10 @@ function Shop() {
                             >
                                 Back to feed
                             </Link>
+                        </div>
+                        <div className="my-3">
+                            Coins: <span className='font-semibold text-[#183618]'>{userCoins}</span>
+
                         </div>
                     </div>
 
@@ -139,8 +147,8 @@ function Shop() {
                                             </div>
                                             <div className="w-full flex items-center justify-center">
                                                 <button>
-                                                    <p className="poke-button w-full px-4 py-2 text-[15px] font-medium text-[#fff8db] cursor-pointer hover:scale-105 transition duration-200" 
-                                                    onClick={() =>  handlePurchase(pokemon.id, Math.floor(Math.pow(pokemon.id - 1, 1.83575))*10)}
+                                                    <p className="poke-button w-full px-4 py-2 text-[15px] font-medium text-[#fff8db] cursor-pointer hover:scale-105 transition duration-200"
+                                                        onClick={() => handlePurchase(pokemon.id, Math.floor(Math.pow(pokemon.id - 1, 1.83575)) * 10)}
                                                     >
                                                         {
                                                             Math.floor(Math.pow(pokemon.id - 1, 1.83575))*10
