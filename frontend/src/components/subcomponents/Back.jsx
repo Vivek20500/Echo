@@ -10,7 +10,7 @@ function Back() {
               onClick={() => {
                 navigate("/home")
               }}
-              className="poke-button px-3 py-1.5 text-[10px]"
+              className="poke-button px-3 py-1.5 text-[10px] cursor-pointer "
             >
               Back to feed
             </button>
