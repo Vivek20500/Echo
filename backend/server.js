@@ -91,9 +91,14 @@ app.post("/login",async(req,res)=>{
                     msg:"Welcome"
                 })
             }else{
-                return res.status(400).json({
-                    msg:"Incorrect Email or Password"
-                })
+                setTimeout(()=>{
+                    return res.status(400).json({
+                        msg:"Incorrect Email or Password"
+                    })
+                },2000)
+                // return res.status(400).json({
+                //     msg:"Incorrect Email or Password"
+                // })
             }
         }else{
             return res.status(400).json({
@@ -106,6 +111,10 @@ app.post("/login",async(req,res)=>{
         })
     }
 })
+app.get("/login", (req, res) => {
+    res.send({msg:"Backend is running!"});
+});
+
 app.get("/auth",auth,async(req,res)=>{
    res.json({ success: true })
 
