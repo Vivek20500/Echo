@@ -32,9 +32,11 @@ function Login() {
       setMessage(err)
     }
   }
+  
 
   return (
     <>
+      
       <div className='page-enter relative flex min-h-screen w-full items-center justify-center px-4 py-8 text-slate-100'>
         <div className='auth-panel z-10 w-full max-w-sm overflow-hidden game-panel'>
           <div className='border-b-4 border-[#233b1d] bg-[#5fb34b] px-5 py-5'>

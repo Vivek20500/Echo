@@ -75,7 +75,6 @@ function Home() {
 
     const [showRight, setShowRight] = useState(false)
     const [showLeft, setShowLeft] = useState(false)
-
     const handleLeftToggle = () => {
         setShowLeft(!showLeft);
     }
@@ -87,11 +86,11 @@ function Home() {
     return (
         <>
             <Header />
-            <div className="fixed h-fit w-fit z-50 top-9/12 right-4 rounded-lg p-2 flex flex-col lg:hidden "> 
+            <div className="fixed h-fit w-fit z-50 top-9/12 right-4 rounded-lg p-2 flex flex-col lg:hidden ">
                 <button className="h-20 w-40 rounded-t-full bg-red-600 px-3 py-1.5  z-50 border-4 border-[#233b1d] pixel-title text-sm text-[#fff8db] cursor-pointer"
                     onClick={() => setShowLeft(!showLeft)}
                 >
-                    {showLeft ? <p>X</p> : <p>STATS</p>} 
+                    {showLeft ? <p>X</p> : <p>STATS</p>}
                 </button>
                 {/* <div className="h-1 w-full bg-[#233b1d]"></div> */}
                 <div className="absolute top-17 left-17 z-99 h-10 w-10 bg-white border-8 rounded-full border-[#233b1d]"></div>
@@ -157,9 +156,6 @@ function Home() {
                 <div className="hidden lg:block">
                     <Right />
                 </div>
-
-
-                
                 <div className={`${showLeft ? "fixed" : "hidden"} left-0 top-0 z-50 h-full w-full bg-[#000000]/50 lg:hidden`}>
                     <Left />
                 </div>

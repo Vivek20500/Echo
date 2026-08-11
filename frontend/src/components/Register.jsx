@@ -34,7 +34,7 @@ function Register() {
             name,email:lowerEmail,password
           })
           alert(response.data.msg)
-          navigate('/')
+          navigate('/tutorial')
         }catch(err){
           if (err.response){
             setMessage(err.response.data.msg)

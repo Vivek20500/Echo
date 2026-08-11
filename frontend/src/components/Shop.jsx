@@ -81,7 +81,7 @@ function Shop() {
             </div>
             <main className="page-enter relative z-10 mx-auto w-full max-w-4xl space-y-4 p-3 sm:p-6">
                 <section className="game-panel overflow-hidden rounded-2xl">
-                    <div className="relative overflow-hidden border-b-4 border-[#233b1d] bg-[#7ccf63] px-2 py-2 flex flex-col gap-2 flex-row items-center justify-between sm:px-4 sm:py-3">
+                    <div className="relative overflow-hidden border-b-4 border-[#233b1d] bg-[#7ccf63] px-2 py-2 flex  gap-2 flex-row items-center justify-between sm:px-4 sm:py-3">
 
                         <div className="relative flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
 
